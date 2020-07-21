@@ -8,6 +8,13 @@
 * João Rafael Gomes Varela, up201706072@fe.up.pt
 * Vítor Hugo Pereira Barbosa, up201703591@fe.up.pt
 
+### Video presentation
+
+[![Video presentation](https://i.imgur.com/Tciwpmk.png)](https://youtu.be/Ilf0n3vCFHE)
+
+The video is available at: https://youtu.be/Ilf0n3vCFHE
+
+
 ### Artefacts
 
 * User Requirements specification
